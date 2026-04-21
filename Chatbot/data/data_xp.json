@@ -1,0 +1,42 @@
+{
+  "1494284630570958868": {
+    "xp": 50,
+    "logs": [
+      {
+        "ts": "16/04 12:41",
+        "amount": 50,
+        "reason": "Pomodoro cycle 1"
+      }
+    ]
+  },
+  "875052488938639441": {
+    "xp": 250,
+    "logs": [
+      {
+        "ts": "20/04 13:48",
+        "amount": 50,
+        "reason": "Pomodoro cycle 5"
+      },
+      {
+        "ts": "20/04 13:48",
+        "amount": 50,
+        "reason": "Pomodoro cycle 4"
+      },
+      {
+        "ts": "20/04 13:48",
+        "amount": 50,
+        "reason": "Pomodoro cycle 3"
+      },
+      {
+        "ts": "20/04 13:48",
+        "amount": 50,
+        "reason": "Pomodoro cycle 2"
+      },
+      {
+        "ts": "20/04 13:48",
+        "amount": 50,
+        "reason": "Pomodoro cycle 1"
+      }
+    ]
+  }
+}
